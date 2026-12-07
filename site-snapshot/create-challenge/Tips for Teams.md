@@ -1,7 +1,7 @@
 ---
 title: "Tips for Teams"
 url: https://beaver-works-assistive-tech.mit.edu/create-challenge/tips-for-teams
-snapshot_date: 2026-05-11
+snapshot_date: 2026-12-07
 source_html: tips-for-teams.html
 content_status: migrated
 ---
@@ -30,3 +30,5 @@ Bad ideas that we have seen teams enthusiastically execute.
 2. **Treat everything as a competition.** The Challenge is not fundamentally a contest. Focus on learning, co-design, and solving a real problem rather than trying to outperform other teams.
 3. **Come up with a product first and then find a co-designer.** If you build for your own idea instead of a co-designer’s real need, your project is unlikely to be feasible or meaningful.
 4. **Ignore the course.** The course is part of the Challenge and supports your project work. Skipping it usually makes the work harder, limits your learning, and reduces your chances of success.
+
+**Update (2026-12-07), registration hidden:** removed the registration interest band. Descriptions of open registration above are out of date. Confirmed live 2026-12-07.

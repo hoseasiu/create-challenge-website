@@ -2,7 +2,7 @@
 title: "Students and Coaches"
 url: https://beaver-works-assistive-tech.mit.edu/take-part/students-and-coaches
 source_html: students-and-coaches.html
-snapshot_date: 2026-11-14
+snapshot_date: 2026-12-07
 content_status: stub
 ---
 
@@ -24,3 +24,5 @@ Onboarding guide for new teams: how to register, form a team, find a co-designer
 Onboarding guide for new teams (high school and college divisions): how to register, form a team, find a co-designer, and begin working through the CRE[AT]E Course materials.
 
 **Update (2026-08-05, issues #10 and #21):** Opening now names both high school and college divisions up front instead of leading with high-school-only framing. Registration messaging updated from implied-closed ("Get notified when registration opens") to an accurate 2026-2027 open-registration announcement, with CTAs linking to the live Formstack form (`https://mit-bwsi.formstack.com/forms/create_team_application_2026_2027`).
+
+**Update (2026-12-07), registration hidden:** removed the whole "Register" section, the registration interest band and the intro's registration wording; re-alternated section backgrounds. Descriptions of open registration above are out of date. Confirmed live 2026-12-07.

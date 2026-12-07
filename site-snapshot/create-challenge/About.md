@@ -2,7 +2,7 @@
 title: "About"
 url: https://beaver-works-assistive-tech.mit.edu/create-challenge/about
 source_html: about.html
-snapshot_date: 2026-05-11
+snapshot_date: 2026-12-07
 ---
 
 # About the CRE[AT]E Challenge
@@ -35,3 +35,5 @@ In the CRE[AT]E Challenge:
 - students take an online course about disability, assistive technology, and engineering design
 - teams of 2–5 students work with a member of their community with a disability or other impairment to daily living (a co-designer)
 - students and co-designers work together to prototype a solution for the co-designer
+
+**Update (2026-12-07), registration hidden:** removed the "registration is open" paragraphs and the Register button; "In the meanwhile, please read" is now "Please read". Descriptions of open registration above are out of date. Confirmed live 2026-12-07.
